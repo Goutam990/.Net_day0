@@ -6,10 +6,309 @@ namespace MyApp
     {
         static void Main(string[] args)
         {
+            // printing text to console
+            // WriteLine() is a method of Console class . 
+            // Console is a class under System namespace.
+
+            /*
             Console.WriteLine("Hello, World!");
             Console.WriteLine("Goutam_Tiwari");
             Console.WriteLine("Akki_Fighter");
             Console.WriteLine("Ajay_Devgan");
+
+            // we can also print result of numeric data - example - sum
+            Console.WriteLine(2 + 5);
+
+            // Write() method --> similar to WriteLine(). 
+            // diffrence is --> new line add nhi krta --> Write() ye method.
+            Console.Write("Started Knowing about you C#");
+            Console.Write(" Showing the use of Write() method --> not adding a new line");
+            */
+            // Giving commands - similar to java
+
+            Console.WriteLine();
+
+            // Variable - A Container to hold some data
+            // 1. int - Integer values only
+            // 2. double - Storing floating point number --> decimal number
+            // 3. char   - Stores single character. Such as 'a' , 'B' . 
+            //   Important -- character hmesa single quotes m rhega.
+
+            // 4.string   - stores text -- string values are surronded by double quotes
+            // 5. bool    - stores values as "true" or "false"
+
+
+            // --------------------------------------------------------
+            // ==================Declaring Variable===================
+
+
+            string name = "Goutam";
+            Console.WriteLine(name);
+
+            int num = 34;
+            Console.WriteLine(num);
+
+            char ch = 'a';
+            Console.WriteLine(ch);
+
+            char ch2 = 'A';
+            Console.WriteLine(ch2);
+
+            bool LieDetector = false;
+            Console.WriteLine(LieDetector);
+
+            // Similar to java.
+            // also declare variable then assign value to it
+            int firstNumber;   // only declare variable. 
+            firstNumber = 2;
+            Console.WriteLine(firstNumber);
+
+
+            // Double  as a datatype
+            double doubled_num = 22.4D;
+            Console.WriteLine(doubled_num);
+
+            // constant --- want to declare a fixed variable.. ( unchangeable and read-only:)
+            // const int Pi = 3.14; // Error --> 3.14 is decimal value
+            const double Pi = 3.14;   //3.14 is a decimal value , must be stored in double
+            Console.WriteLine(Pi);
+
+            // Showing variables values onto the screen directly.
+            Console.WriteLine(3 + 2);
+
+            // concatination operator  - (text + value)
+            Console.WriteLine("Sum of two numbers- " + (3 + 5));
+
+            // String concatenation
+            string Company_firstName = "HomePage";
+            string Company_lastName = "It Solution";
+            Console.WriteLine(Company_firstName + " " + Company_lastName);
+
+
+            //    As we know + operator in between integer value will act like mathematical additon operator
+            // Console.WriteLine(3 + 5);
+
+
+            // ==========================================
+            // ===============Declaring multiple int in one line ====
+            int x = 2, y = 3, z = 5;
+            Console.WriteLine(x + y + z);
+
+            // String Declarations in one line.
+            string str1 = "My Name is", str2 = " Goutam Tiwari";
+            Console.WriteLine(str1 + str2);
+
+            // ========================
+            // Revision --- Identifiers --- Names that given to any variable.
+            // Identifiers -- could be short as (x,y) or Descriptive as (age,Name)
+            // Descriptive names in order to create understandable code.
+            int _Iam_a_Number = 34;
+            Console.WriteLine(_Iam_a_Number);
+
+
+            //    ===============================
+            //    Naming conventions of a variable.
+            // 1. C# allows us to start varible name with (_)underscore also.
+            // 2. should start with small letter
+            // 3. variable names are case sensitive --> myVar nd MyVar both are diff.
+            // 4. As we know Keywords are the reserved words . 
+            //   can not be given as a name to any variable.
+
+
+            // Always try to give a meaningfull name 
+            /*
+            int m = 20;
+            int minutes = 20;
+            */
+            // here both hold same value. but more descriptive name(minutes) provides more 
+            // understanding of code.
+
+            // =============================================
+            // Integer type data ke liye --> int aur long (will depend on the value)
+            // Decimal values            --> float aur double ()
+
+            // numbers are int (for whole numbers) and double (for floating point numbers).
+
+            // =================================================
+            // when int is not large enough to store the value then long will be used. 
+
+            // ================================================
+            // float or double ke bech m precision matter krti h.
+            // precision of float is only 6 or 7 decimal digits. whereas
+            // precision of doublt is about 15 decimal digits.
+            // Its safer to use double 
+
+            // ================================================
+            // Type Casting 
+            // 1. implicit Casting -- automatically coverts larger to smaller size type. 
+            // 2. explicit Casting -- manually coverting datatypes
+            //   by writing the datatype in parenthesis.
+
+
+            // Implicit TypeCasting - Automatically converting smaller to larger DT.
+            /*
+            int integerValue = 5;
+            double doubledValue = integerValue;  //automatically converts int to double.
+
+            //  parenthesis m likhne ki jarurt nhi type ko 
+            Console.WriteLine(doubledValue);
+
+            */
+
+
+
+            // Explicit TypeCasting - Manually converting larger DT to smaller DT.(double to int)
+            /*
+            double x01 = 2.34;
+            int x02 = (int)x01;
+
+            Console.WriteLine("Before Type Casting:- " + x01);
+            Console.WriteLine("After Type Casting double to int:- " + x02);
+
+             
+            */
+
+            //    =====================Build-in methods - for TypeCasting=======================
+            // Convert.ToBoolean, Convert.ToDouble, Convert.ToString, 
+            /*
+            int n1 = 1;
+            Console.WriteLine(Convert.ToBoolean(n1));
+            Console.WriteLine(Convert.ToString(n1));
+            Console.WriteLine(Convert.ToInt32(n1));
+            /*
+
+            //    Coverting boolean to string
+            /*
+            bool Marital_status = false;
+            Console.WriteLine("Before converting bool to stirng - " + Marital_status);
+            Console.WriteLine("converting Bool to string - " + Convert.ToString(Marital_status));
+            */
+
+            // =====================Taking input From users=========================
+            // Console.ReadLine() is used to get input from the user. 
+            /*
+            Console.WriteLine("Enter Your Name Mahasaye :- ");
+            string Name = Console.ReadLine();
+            Console.WriteLine("You Entered :- " + Name);
+            */
+
+            // ====================================================================
+            // Note - Console.ReadLine(); -- returns a string. You cannot catch or receive it in  int D.T
+
+            // Example 
+            /*
+            int yourAge = Console.ReadLine();   // Error -- string retured by ReadLine() method.But storing result in integer -- will through an error. 
+            Console.WriteLine(yourAge);
+            */
+
+            // ===========Fixing this  ===========================
+            // 1. catching the result into string variable.
+            // 2. using explicit type casting
+            /*
+            string yourAge = Console.ReadLine();   // Error -- string retured by ReadLine() method.But storing result in integer -- will through an error. 
+            Console.WriteLine(yourAge);
+            */
+
+            /*
+            Console.WriteLine("Enter Your age:- ");
+            int yourAge = Convert.ToInt32(Console.ReadLine());
+            Console.WriteLine("you entered : - " + yourAge);
+            */
+
+
+            // ============================================
+            // Math class has many methods. 
+            Console.WriteLine(Math.Max(5, 6));  //highest value of x and y
+            Console.WriteLine(Math.Min(3, 7));  // lowest value of x and y
+            Console.WriteLine(Math.Sqrt(64));   //Returns sq root of x
+            Console.WriteLine(Math.Abs(-234234)); //Return absolute +ive of x. 
+            Console.WriteLine(Math.Round(55.55)); // rounds off to nearest whole number.
+
+
+            //  ==========================================
+            // C# - Strings
+            // Strings are Used to store --> text values. 
+            // Strings are the collection of characters enclose within doubled quotes.
+            /*
+            string str1;
+            str1 = "helloEmployess";
+            Console.WriteLine(str1);
+            */
+
+            // to get the length of a string - .Length property is used - similar to java
+            // Console.WriteLine("Length of given str1 is :- " + str1.Length);
+
+            // toUpper() & toLower() both are the methods
+            Console.WriteLine(str1.ToUpper());
+            Console.WriteLine(str1.ToLower());
+
+
+            // =========================================
+            // String concatenation 
+            // + operator can be used between strings to combine them. This is called concatenation.
+            string str3 = "Laptop";
+            string str4 = " ka charger";
+            Console.WriteLine(str3 + str4);
+
+
+            // string.Concat() method can be also used to concat the strings
+            Console.WriteLine("Concatenation using .Concat() method " + string.Concat(str3, str4));
+
+
+            // + can be used for both 
+            // in case of numbers . + will add numbers.
+            // in case of Strings --> strings will be concatenated. 
+
+
+            // int x = 2;
+            // int y = 3;
+            // Console.WriteLine(x + y); // 5
+
+            // string x2 = "phliString";
+            // string x3 = "dusriString";
+            // Console.WriteLine(x2 + x3);
+
+
+            // ===================================
+            // String Interpolation
+            // just like js -- to use varible value within a string .. we use string interpolation. 
+
+            // $ (doller) symbol string ki starting m 
+            // then double quotes ke andr jaha bhi value access krni h vha variable ke name likhdo {} ke andr. 
+
+            string first_name = "Goutam";
+            string second_name = "Tiwari";
+
+            string Full_name = $"My full name is : {first_name} {second_name}";
+            Console.WriteLine(Full_name);
+
+            // ===========================================================
+            // Accessing the strings
+            // indexing starts from 0 
+            string str5 = "MyNameIsTiwariji";
+            Console.Write(str5[0]);
+            Console.Write(str5[1]);
+
+            Console.WriteLine();
+            // IndexOf() method - to find the index position of a specific character.
+            // stringkaname.IndexOf(passthecharacter);
+
+            string str6 = "Lucifer";
+            Console.WriteLine(str6.IndexOf('L'));
+            Console.WriteLine(str6.IndexOf('u'));
+
+            // ===============================================================
+            Console.WriteLine();
+
+
+
+            
+            
+            
+
+
+
+
         }
     }
 }

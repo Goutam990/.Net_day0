@@ -12,3 +12,4 @@ C:\Users\Goutam Tiwari\OneDrive\Desktop\.Net_2025\MyApp\obj\Debug\net9.0\refint\
 C:\Users\Goutam Tiwari\OneDrive\Desktop\.Net_2025\MyApp\obj\Debug\net9.0\MyApp.pdb
 C:\Users\Goutam Tiwari\OneDrive\Desktop\.Net_2025\MyApp\obj\Debug\net9.0\MyApp.genruntimeconfig.cache
 C:\Users\Goutam Tiwari\OneDrive\Desktop\.Net_2025\MyApp\obj\Debug\net9.0\ref\MyApp.dll
+C:\Users\Goutam Tiwari\OneDrive\Desktop\.Net_2025\MyApp\obj\Debug\net9.0\MyApp.sourcelink.json
